@@ -1,0 +1,90 @@
+# Apache Bigtop Juju Charming Effort
+
+As a community, this is the core set of the [Apache Bigtop components](https://ci.bigtop.apache.org/view/Packages/job/Bigtop-trunk-packages/) that we want to ensure have Juju Charms available in the Bigtop repo for cloud deployment, usage, and testing by the end of the 16.10 cycle (i.e., October 2016).
+
+Feedback or contributions to this list are welcome here, on the [Juju mailing list](mailto:juju@lists.ubuntu.com), or on the [Apache Bigtop mailing list](mailto:dev@bigtop.apache.org).
+
+* Apache Hadoop
+  * [X] Charm: [apache/bigtop#108](https://github.com/apache/bigtop/pull/108)
+  * [X] Submitted: [BIGTOP-2435](https://issues.apache.org/jira/browse/BIGTOP-2435)
+  * [ ] Accepted: TBD
+
+* Apache Spark
+  * [X] Charm: []()
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Zookeeper
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Zeppelin
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Kafka
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Ignite-Hadoop
+  * [X] Charm: [juju-solutions/bigtop#3](https://github.com/juju-solutions/bigtop/pull/3)
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache HBase
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Hive
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Pig
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Hue
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Oozie
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Alluxio (Tachyon)
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Mahout
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Sqoop2
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Tez
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Flink
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
+
+* Apache Flume
+  * [ ] Charm: TBD
+  * [ ] Submitted: TBD
+  * [ ] Accepted: TBD
