@@ -2,7 +2,7 @@
 
 As a community, this is the core set of the [Apache Bigtop components](https://ci.bigtop.apache.org/view/Packages/job/Bigtop-trunk-packages/) that we want to ensure have Juju Charms available in the Bigtop repo for cloud deployment, usage, and testing by the end of the 16.10 cycle (i.e., October 2016).
 
-Feedback or contributions to this list are welcome here, on the [Juju mailing list](mailto:juju@lists.ubuntu.com), or on the [Apache Bigtop mailing list](mailto:dev@bigtop.apache.org).
+Feedback or contributions to this list are welcome here, on the [Juju mailing list](mailto:juju@lists.ubuntu.com), or on the [Apache Bigtop mailing list](mailto:dev@bigtop.apache.org).  If you want to contribute to one of these or another component, please let us know!
 
 * Apache Hadoop
   * [X] Charm: [apache/bigtop#108](https://github.com/apache/bigtop/pull/108)
