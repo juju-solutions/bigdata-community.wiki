@@ -1,17 +1,1 @@
-Welcome to the bigdata-community wiki!
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-kevin was here.
+Please see [[16.10 Roadmap]] for our current cycle areas of focus.
