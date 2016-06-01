@@ -2,7 +2,7 @@ For consistency and to make it easy for anyone to update patches to upstream Big
 
 1. Create a Jira ticket with the description of the problem.
 
-2. Create branch in the [juju-solutions/bigtop](https://github.com/juju-solutions/bigtop) fork named BIGTOP-XXXX, where XXXX is the Jira ticket number.
+2. Create branch in the [juju-solutions/bigtop](https://github.com/juju-solutions/bigtop) fork named `BIGTOP-XXXX`, where `XXXX` is the Jira ticket number.
 
 3. Commit the change with a commit message of the form `BIGTOP-XXXX: message` and push it to the branch.
 
