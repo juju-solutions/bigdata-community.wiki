@@ -5,27 +5,27 @@ As a community, this is the core set of the [Apache Bigtop components](https://c
 Feedback or contributions to this list are welcome here, on the [Juju mailing list](mailto:juju@lists.ubuntu.com), or on the [Apache Bigtop mailing list](mailto:dev@bigtop.apache.org).  If you want to contribute to one of these or another component, please let us know!
 
 * Apache Hadoop
-  * [X] Charm: [apache/bigtop#108](https://github.com/apache/bigtop/pull/108)
+  * [X] Charm: [bigtop-packages/src/charm/hadoop/*](https://github.com/juju-solutions/bigtop/tree/master/bigtop-packages/src/charm/hadoop)
   * [X] Submitted: [BIGTOP-2435](https://issues.apache.org/jira/browse/BIGTOP-2435)
   * [ ] Accepted: TBD
 
 * Apache Spark
-  * [X] Charm: []()
+  * [X] Charm: [bigtop-packages/src/charm/spark/layer-spark](https://github.com/juju-solutions/bigtop/tree/spark/bigtop-packages/src/charm/spark/layer-spark)
   * [ ] Submitted: TBD
   * [ ] Accepted: TBD
 
 * Apache Zookeeper
-  * [ ] Charm: TBD
+  * [ ] Charm: (in progress) [layer-apache-bigtop-zookeeper](https://github.com/juju-solutions/layer-apache-bigtop-zookeeper)
   * [ ] Submitted: TBD
   * [ ] Accepted: TBD
 
 * Apache Zeppelin
-  * [ ] Charm: TBD
+  * [ ] Charm: (in progress) []()
   * [ ] Submitted: TBD
   * [ ] Accepted: TBD
 
 * Apache Kafka
-  * [ ] Charm: TBD
+  * [ ] Charm: (in progress) [apache-bigtop-kafka](https://github.com/juju-solutions/apache-bigtop-kafka)
   * [ ] Submitted: TBD
   * [ ] Accepted: TBD
 
@@ -45,7 +45,7 @@ Feedback or contributions to this list are welcome here, on the [Juju mailing li
   * [ ] Accepted: TBD
 
 * Apache Pig
-  * [ ] Charm: TBD
+  * [ ] Charm: (in progress) [layer-apache-bigtop-pig](https://github.com/juju-solutions/layer-apache-bigtop-pig)
   * [ ] Submitted: TBD
   * [ ] Accepted: TBD
 
