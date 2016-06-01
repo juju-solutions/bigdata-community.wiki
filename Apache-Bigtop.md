@@ -35,7 +35,7 @@ Feedback or contributions to this list are welcome here, on the [Juju mailing li
   * [ ] Accepted: TBD
 
 * Apache HBase
-  * [ ] Charm: TBD
+  * [ ] Charm: (in progress) [juju-solutions/bigtop#4](https://github.com/juju-solutions/bigtop/pull/4)
   * [ ] Submitted: TBD
   * [ ] Accepted: TBD
 
