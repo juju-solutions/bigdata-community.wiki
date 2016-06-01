@@ -1,10 +1,10 @@
 For consistency and to make it easy for anyone to update patches to upstream Bigtop based on review, we should use the following process for managing our proposed contributions:
 
-1. Create a Jira ticket with the description of the problem.
+1. Create a [Jira ticket](https://issues.apache.org/jira/browse/BIGTOP/) with the description of the problem.
 
-2. Create branch in the [juju-solutions/bigtop](https://github.com/juju-solutions/bigtop) fork named `BIGTOP-XXXX`, where `XXXX` is the Jira ticket number.
+2. Create branch in the [juju-solutions/bigtop](https://github.com/juju-solutions/bigtop) fork named `BIGTOP-XXXX`, where `XXXX` is the Jira ticket number, e.g. [BIGTOP-2458](https://github.com/juju-solutions/bigtop/tree/BIGTOP-2458).
 
-3. Commit the change with a commit message of the form `BIGTOP-XXXX: message` and push it to the branch.
+3. Commit the change with a commit message of the form `BIGTOP-XXXX: message` and push it to the branch, e.g. [dba76e](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196).
 
 4. Get the patch file by appending `.patch` to the commit URL.   For example, for Jira ticket number 2458, you would look at the list of [commits for the branch](https://github.com/juju-solutions/bigtop/commits/BIGTOP-2458), selecting the [most recent commit](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196), and [appending `.patch` to the URL](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196.patch).
 
