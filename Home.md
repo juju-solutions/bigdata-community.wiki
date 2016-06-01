@@ -1,1 +1,1 @@
-Please see [[16.10 Roadmap]] for our current cycle areas of focus.
+Please see [[16.10 Roadmap]] for our current areas of focus.
