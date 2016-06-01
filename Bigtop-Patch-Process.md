@@ -1,0 +1,15 @@
+For consistency and to make it easy for anyone to update patches to upstream Bigtop based on review, we should use the following process for managing our proposed contributions:
+
+1. Create a Jira ticket with the description of the problem.
+
+2. Create branch in [juju-solutions/bigtop](https://github.com/juju-solutions/bigtop) named BIGTOP-XXXX, where XXXX is the Jira ticket number.
+
+3. Commit the change with a commit message of the form `BIGTOP-XXXX: message` and push it to the branch.
+
+4. Get the patch file by appending `.patch` to the commit URL.   For example, for Jira ticket number 2458, you would look at the list of [commits for the branch](https://github.com/juju-solutions/bigtop/commits/BIGTOP-2458), selecting the [most recent commit](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196), and [appending `.patch` to the URL](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196.patch).
+
+5. Put the patch file with the [other patches](https://github.com/juju-solutions/layer-apache-bigtop-base/tree/master/resources) using the `BIGTOP-XXXX.patch` convention.
+
+6. Upload `BIGTOP-XXXX.patch` file to the Jira ticket and click the Submit Patch button to mark it as Patch Available.
+
+If changes need to be made in the patch, make sure that you use `git commit --amend` so that the branch only has a single commit with the correct patch and then `git push --force` to replace the previous commit with the new one.  Then repeat steps 4 through 6 to update the base layer and Jira ticket.  When updating a patch on Jira, just upload the new patch and leave the existing patch in place for historical reference (patches can be sorted by date to easily tell which is the newest).
