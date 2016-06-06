@@ -4,11 +4,11 @@ For consistency and to make it easy for anyone to update patches to upstream Big
 
 2. Create branch in the [juju-solutions/bigtop](https://github.com/juju-solutions/bigtop) fork named `BIGTOP-XXXX`, where `XXXX` is the Jira ticket number, e.g. [BIGTOP-2458](https://github.com/juju-solutions/bigtop/tree/BIGTOP-2458).
 
-3. Commit the change with a commit message of the form `BIGTOP-XXXX: message` and push it to the branch, e.g. [dba76e](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196).
+3. Commit the change with a commit message of the form `BIGTOP-XXXX: message` and push it to the branch, e.g. [dba76e](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196). Note the commit message **must** match the title of your JIRA ticket.
 
 4. Get the patch file by appending `.patch` to the commit URL.   For example, for Jira ticket number 2458, you would look at the list of [commits for the branch](https://github.com/juju-solutions/bigtop/commits/BIGTOP-2458), selecting the [most recent commit](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196), and [appending `.patch` to the URL](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196.patch).
 
-5. Put the patch file with the [other patches](https://github.com/juju-solutions/layer-apache-bigtop-base/tree/master/resources) using the `BIGTOP-XXXX.patch` convention.
+5. Put the patch file in the `layer-apache-bigtop-base` repository (master branch) with the [other patches](https://github.com/juju-solutions/layer-apache-bigtop-base/tree/master/resources) using the `BIGTOP-XXXX.patch` convention. This step ensures your patch is used during the next `charm build`, regardless of when the fix is committed upstream. 
 
 6. Upload `BIGTOP-XXXX.patch` file to the Jira ticket and click the Submit Patch button to mark it as Patch Available.
 
