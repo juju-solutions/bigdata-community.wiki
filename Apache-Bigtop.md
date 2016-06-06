@@ -4,7 +4,7 @@ As a community, this is the core set of the [Apache Bigtop components](https://c
 
 If you're new to Juju and Charms, check out [Getting Started with Juju](https://jujucharms.com/docs/devel/getting-started).
 
-Feedback or contributions to this list are welcome here, on the [Juju mailing list](mailto:juju@lists.ubuntu.com), or on the [Apache Bigtop mailing list](mailto:dev@bigtop.apache.org).  If you want to contribute to one of these or another component, please let us know!
+Feedback or contributions to this list are welcome here, on the [Juju mailing list](mailto:juju@lists.ubuntu.com), on the [Apache Bigtop mailing list](mailto:dev@bigtop.apache.org), or on IRC in #juju or #bigtop on Freenode.  If you want to contribute to one of these or another component, please let us know!
 
 * Apache Hadoop
   * [X] Charm: [bigtop-packages/src/charm/hadoop/*](https://github.com/juju-solutions/bigtop/tree/master/bigtop-packages/src/charm/hadoop)
