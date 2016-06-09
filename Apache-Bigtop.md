@@ -19,7 +19,7 @@ If you want to contribute to one of these or another component, please let us kn
   * [ ] Accepted: TBD
 
 * Apache Zookeeper
-  * [ ] Charm: (in progress) [layer-apache-bigtop-zookeeper](https://github.com/juju-solutions/layer-apache-bigtop-zookeeper)
+  * [X] Charm: (in progress) [layer-apache-bigtop-zookeeper](https://github.com/juju-solutions/bigtop/tree/feature/zookeeper-charm)
   * [ ] Submitted: TBD
   * [ ] Accepted: TBD
 
