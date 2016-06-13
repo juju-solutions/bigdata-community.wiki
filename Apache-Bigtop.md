@@ -50,7 +50,7 @@ If you want to contribute to one of these or another component, please let us kn
 
 * Apache Pig
   * [X] Charm: https://jujucharms.com/pig/
-  * [X] Submitted: [https://issues.apache.org/jira/browse/BIGTOP-2482]
+  * [X] Submitted: https://issues.apache.org/jira/browse/BIGTOP-2482
   * [ ] Accepted: TBD
 
 * Apache Hue
