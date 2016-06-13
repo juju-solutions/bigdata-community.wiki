@@ -49,8 +49,8 @@ If you want to contribute to one of these or another component, please let us kn
   * [ ] Accepted: TBD
 
 * Apache Pig
-  * [ ] Charm: (in progress) [layer-apache-bigtop-pig](https://github.com/juju-solutions/layer-apache-bigtop-pig)
-  * [ ] Submitted: TBD
+  * [X] Charm: (in progress) [layer-apache-bigtop-pig](https://github.com/juju-solutions/layer-apache-bigtop-pig)
+  * [X] Submitted: TBD
   * [ ] Accepted: TBD
 
 * Apache Hue
