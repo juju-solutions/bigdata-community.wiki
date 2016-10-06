@@ -2,7 +2,7 @@ For consistency, we should use the following process for managing our proposed c
 
 1. Create a [Jira ticket](https://issues.apache.org/jira/browse/BIGTOP/) with the description of the problem. The priority should be `Minor` for most things, and only `Major` if it is fixing a bug that prevents something from working as expected.  The component should be `deployment` for new charms or bundles, as well as for changes to the puppet manifests.
 
-2. Create branch in the [juju-solutions/bigtop](https://github.com/juju-solutions/bigtop) fork named `[bug|feature]/jira-XXXX/description`, where `XXXX` is the Jira ticket number, e.g. [bug/jira-2458/hostname-check](https://github.com/juju-solutions/bigtop/tree/BIGTOP-2458).
+2. Create branch in the [juju-solutions/bigtop](https://github.com/juju-solutions/bigtop) fork named `[bug|feature]/BIGTOP-XXXX/description`, where `XXXX` is the Jira ticket number, e.g. [bug/BIGTOP-2548/xenial-charm-refresh](https://github.com/juju-solutions/bigtop/tree/bug/BIGTOP-2548/xenial-charm-refresh).
 
 3. Commit the change with a commit message of the form `BIGTOP-XXXX: message`. **NOTE**: `message` **must** match the title of your JIRA ticket.  Then push it to the branch you created above.  E.g. [dba76e](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196).
 
