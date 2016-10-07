@@ -4,9 +4,9 @@ For consistency, we should use the following process for managing our proposed c
 
 2. Create branch in the [juju-solutions/bigtop](https://github.com/juju-solutions/bigtop) fork named `[bug|feature]/BIGTOP-XXXX/description`, where `XXXX` is the Jira ticket number, e.g. [bug/BIGTOP-2548/xenial-charm-refresh](https://github.com/juju-solutions/bigtop/tree/bug/BIGTOP-2548/xenial-charm-refresh).
 
-3. Commit the change with a commit message of the form `BIGTOP-XXXX: message`. **NOTE**: `message` **must** match the title of your JIRA ticket.  Then push it to the branch you created above.  E.g. [dba76e](https://github.com/juju-solutions/bigtop/commit/dba76ee751de9041a03c69d896a3038898664196).
+3. Commit the change with a commit message of the form `BIGTOP-XXXX: message`. **NOTE**: `message` **must** match the title of your JIRA ticket.  Then push it to the branch you created above.  E.g. [cc3eb9d](https://github.com/juju-solutions/bigtop/commit/cc3eb9d20c9a3ab291bb0354391a9effe36de482).
 
-4. Open a pull request from your branch to the upstream Apache Bigtop repository, e.g. [PR 114](https://github.com/apache/bigtop/pull/114). Again, ensure the PR title exactly matches the title of your Jira ticket prefixed by the `BIGTOP-XXXX` ticket number.
+4. Open a pull request from your branch to the upstream Apache Bigtop repository, e.g. [PR 148](https://github.com/apache/bigtop/pull/148). Again, ensure the PR title exactly matches the title of your Jira ticket prefixed by the `BIGTOP-XXXX` ticket number.
 
 7. Refresh your Jira ticket. You should see your GitHub PR linked to the ticket.  You should also see a comment by [ASF GitHub Bot](https://issues.apache.org/jira/secure/ViewProfile.jspa?name=githubbot) with information about the PR which includes a link to the PR's patch file, which is the PR URL with `.patch` appended to it.  For example, [BIGTOP-2469](https://issues.apache.org/jira/browse/BIGTOP-2469) contains a link to [https://github.com/apache/bigtop/pull/113.patch](https://github.com/apache/bigtop/pull/113.patch).  Once you do, click the Submit Patch button in the ticket to inform committers that this ticket has a Patch Available.
 
